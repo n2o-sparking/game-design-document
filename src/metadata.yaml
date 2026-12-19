@@ -6,9 +6,10 @@ date: "\\today"
 documentclass: report
 lang: ru
 
-mainfont: "FreeSerif"
-monofont: "FreeMono"
+mainfont: "Inter"
+monofont: "Adwaita Mono"
 fontsize: 11pt
+geometry: margin=2cm
 
 numbersections: true
 toc: true
