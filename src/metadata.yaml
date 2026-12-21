@@ -6,7 +6,7 @@ date: "\\today"
 documentclass: report
 lang: ru
 
-mainfont: "Inter"
+mainfont: "Adwaita Sans"
 monofont: "Adwaita Mono"
 fontsize: 11pt
 geometry: margin=2cm
